@@ -15,9 +15,8 @@
   <data name="FooterDescription" xml:space="preserve"><value>Buy, sell, and share safely within the student community.</value></data>
   <data name="IndependentNotice" xml:space="preserve"><value>An independent student marketplace.</value></data>
   <data name="VerifiedStudentMarketplace" xml:space="preserve"><value>Verified student marketplace</value></data>
-  <data name="HeroTitle" xml:space="preserve"><value>Find what you need. Sell what you no longer use.</value></data>
+  <data name="HeroTitle" xml:space="preserve"><value>Welcome to your student marketplace, where you can find what you need from Zarqa University students.</value></data>
   <data name="HeroText" xml:space="preserve"><value>A safer, simpler marketplace created for Zarqa University students.</value></data>
-  <data name="SmartSearchPlaceholder" xml:space="preserve"><value>Try “networking book under 10 JOD”</value></data>
   <data name="BrowseListings" xml:space="preserve"><value>Browse listings</value></data>
   <data name="BuiltForStudents" xml:space="preserve"><value>Built around student trust</value></data>
   <data name="TrustText" xml:space="preserve"><value>Human review and clear safeguards help keep the community useful.</value></data>
@@ -93,8 +92,8 @@
   <data name="PasswordRequirements" xml:space="preserve"><value>Use at least 8 characters with uppercase, lowercase, number, and symbol.</value></data>
   <data name="IAgree" xml:space="preserve"><value>I agree to the</value></data>
   <data name="CreateAccount" xml:space="preserve"><value>Create account</value></data>
+  <data name="HeaderCreateAccount" xml:space="preserve"><value>Create account</value></data>
   <data name="WelcomeBackAside" xml:space="preserve"><value>Your campus marketplace, all in one place.</value></data>
-  <data name="WelcomeBackAsideText" xml:space="preserve"><value>Discover useful items and connect with verified students.</value></data>
   <data name="WelcomeBack" xml:space="preserve"><value>Welcome back</value></data>
   <data name="LoginText" xml:space="preserve"><value>Log in to manage listings, favorites, and messages.</value></data>
   <data name="RememberMe" xml:space="preserve"><value>Remember me</value></data>

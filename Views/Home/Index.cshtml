@@ -19,16 +19,6 @@
             </div>
             <div class="lead-media"><video src="~/videos/zu-campus.mp4" poster="~/videos/zu-campus-poster.jpg" autoplay muted loop playsinline preload="auto" disablepictureinpicture aria-hidden="true"></video></div>
         </div>
-        <h2 class="visually-hidden">@L["ShopByCategory"]</h2>
-        <div class="faculty-grid">
-            @foreach (var category in Model.Categories)
-            {
-                <a class="faculty-tile" asp-controller="Listings" asp-action="Index" asp-route-CategoryId="@category.Id">
-                    <span class="faculty-thumb"><svg class="icon" aria-hidden="true"><use href="#i-@(category.Slug)" /></svg></span>
-                    <span class="faculty-name">@L[category.Key]</span>
-                </a>
-            }
-        </div>
     </div>
 </section>
 <section class="home-wide home-listings">

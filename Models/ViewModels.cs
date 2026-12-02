@@ -76,7 +76,6 @@ public class ListingFilterViewModel
 
 public class HomeViewModel
 {
-    public IReadOnlyList<Category> Categories { get; set; } = Array.Empty<Category>();
     public IReadOnlyList<Listing> RecentListings { get; set; } = Array.Empty<Listing>();
 }
 

@@ -13,13 +13,11 @@ public class HomeController : Controller
 
     public async Task<IActionResult> Index()
     {
-        var categories = await _db.Categories.AsNoTracking().OrderBy(x => x.SortOrder).ToListAsync();
         var publicListings = _db.Listings.AsNoTracking()
             .Where(x => x.ModerationStatus == ListingModerationStatus.Approved && x.AvailabilityStatus == ListingAvailabilityStatus.Available);
 
         var model = new HomeViewModel
         {
-            Categories = categories,
             RecentListings = await publicListings.Include(x => x.Category).Include(x => x.Images)
                 .OrderByDescending(x => x.CreatedAtUtc).Take(24).ToListAsync()
         };
