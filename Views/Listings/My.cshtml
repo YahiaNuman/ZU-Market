@@ -12,7 +12,7 @@
             @foreach (var item in Model)
             {
                 <article>
-                    <div class="management-image">@if (item.Images.Any()) { <img src="@Url.Action("Image", new { id = item.Images.First().Id })" alt="@item.Title" /> }</div>
+                    <div class="management-image@(item.AvailabilityStatus == ListingAvailabilityStatus.Sold ? " is-sold" : "")">@if (item.AvailabilityStatus == ListingAvailabilityStatus.Sold) { <span class="sold-badge">@L["SoldBadge"]</span> }@if (item.Images.Any()) { <img src="@Url.Action("Image", new { id = item.Images.First().Id })" alt="@item.Title" /> }</div>
                     <div class="management-main">
                         <div><span class="status-badge status-@item.ModerationStatus.ToString().ToLowerInvariant()">@L[item.ModerationStatus.ToString()]</span><span class="status-badge">@L[item.AvailabilityStatus.ToString()]</span></div>
                         <h2><a asp-action="Details" asp-route-id="@item.Id">@item.Title</a></h2>

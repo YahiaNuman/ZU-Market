@@ -15,7 +15,7 @@
   <data name="FooterDescription" xml:space="preserve"><value>Buy, sell, and share safely within the student community.</value></data>
   <data name="IndependentNotice" xml:space="preserve"><value>An independent student marketplace.</value></data>
   <data name="VerifiedStudentMarketplace" xml:space="preserve"><value>Verified student marketplace</value></data>
-  <data name="HeroTitle" xml:space="preserve"><value>Welcome to your student marketplace, where you can find what you need from Zarqa University students.</value></data>
+  <data name="HeroTitle" xml:space="preserve"><value>Welcome to the University Student Market</value></data>
   <data name="HeroText" xml:space="preserve"><value>A safer, simpler marketplace created for Zarqa University students.</value></data>
   <data name="BrowseListings" xml:space="preserve"><value>Browse listings</value></data>
   <data name="BuiltForStudents" xml:space="preserve"><value>Built around student trust</value></data>
@@ -212,7 +212,7 @@
   <data name="Good" xml:space="preserve"><value>Good</value></data>
   <data name="Fair" xml:space="preserve"><value>Fair</value></data>
   <data name="Available" xml:space="preserve"><value>Available</value></data>
-  <data name="Sold" xml:space="preserve"><value>Sold</value></data>
+  <data name="Sold" xml:space="preserve"><value>Sold</value></data><data name="SoldBadge" xml:space="preserve"><value>Sold</value></data>
   <data name="Removed" xml:space="preserve"><value>Removed</value></data>
   <data name="BrandLogoAlt" xml:space="preserve"><value>ZU Market logo</value></data>
   <data name="MarkAvailable" xml:space="preserve"><value>Mark as available</value></data>
